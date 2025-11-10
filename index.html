@@ -1,229 +1,419 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>HUNANIMA — Machines Agricoles Simples</title>
-  <meta name="description" content="HUNANIMA — machines agricoles simples et fiables. Récolte, fourrage et outils pour petites parcelles avec support clair et prix équitable."/>
-  <style>
-    :root{
-      --primary:#1B7F3A;   /* Vert */
-      --accent:#FFD300;    /* Jaune */
-      --nav:#0E4D25;       /* Vert foncé */
-      --ink:#0b0b0b;
-      --muted:#58636f;
-      --card:#ffffff;
-      --bg:#ffffff;
-    }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}
-    img{max-width:100%;display:block}
-    .container{max-width:1100px;margin:0 auto;padding:24px}
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ning Qingyuan LLC — Flavor Concepts & Brand Solutions • Los Angeles</title>
 
-    /* Header */
-    header{background:var(--nav); color:#fff; position:sticky; top:0; z-index:10; box-shadow:0 6px 18px rgba(0,0,0,.08)}
-    .topbar{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 24px}
-    .brand{font-weight:900; letter-spacing:.35px}
-    nav a{display:inline-block; padding:10px 14px; border-radius:12px; color:#eaffea; font-weight:700}
-    nav a:hover{background:rgba(255,255,255,.12)}
-    .cta-btn{background:var(--accent); color:#1a1500; padding:10px 14px; border-radius:12px; font-weight:800}
+<meta name="description" content="Ning Qingyuan LLC, based in Los Angeles, CA — concept development, flavor-focused branding, promotional campaigns, and visual content for food & lifestyle products." />
+<meta name="robots" content="index,follow" />
 
-    /* Hero (animated card) */
-    .hero-wrap{background:linear-gradient(180deg,#ffffff,#f2fff6); padding:42px 24px}
-    .hero-card{
-      background:var(--card); border:1px solid rgba(0,0,0,.06); border-radius:22px;
-      box-shadow:0 30px 60px rgba(0,0,0,.12); padding:28px;
-      display:grid; grid-template-columns:1.15fr .85fr; gap:22px; overflow:hidden;
-      transform:translateY(24px); opacity:0; animation:cardIn .9s ease-out .15s forwards;
-    }
-    @keyframes cardIn{to{transform:translateY(0);opacity:1}}
-    .hero-badge{display:inline-flex; align-items:center; gap:10px; background:#0e3a1d; color:var(--accent); padding:6px 12px; border-radius:999px; font-size:.9rem; font-weight:800}
-    .hero-title{font-size:clamp(26px,4vw,42px); line-height:1.15; margin:14px 0 10px; font-weight:900}
-    .hero-title .grad{background:linear-gradient(90deg,var(--primary),#2fc368); -webkit-background-clip:text; color:transparent}
-    .hero-sub{font-size:1.02rem; color:#2f3540}
-    .hero-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
-    .btn{border:2px solid #0e3a1d; color:#fff; background:#0e3a1d; padding:12px 18px; border-radius:14px; font-weight:800}
-    .btn:hover{transform:translateY(-1px); box-shadow:0 8px 16px rgba(0,0,0,.15)}
-    .btn.secondary{background:var(--accent); color:#1a1500; border-color:var(--accent)}
-    .hero-media{border-radius:18px; overflow:hidden; aspect-ratio:4/3; background:#f6fff8;
-      display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:8px}
-    .hero-media img{object-fit:cover; width:100%; height:100%}
+<meta property="og:title" content="Ning Qingyuan LLC — Flavor & Brand Concepts" />
+<meta property="og:description" content="Creative concepts, visuals, and campaigns for food, spice, and lifestyle brands." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://miro.medium.com/v2/resize:fit:979/1*DgKxy-ysmk92fE_T3KXqqQ.png" />
+<meta property="og:locale" content="en_US" />
 
-    /* Sections */
-    section{padding:56px 24px}
-    section h2{font-size:clamp(22px,3vw,32px); margin:0 0 14px; font-weight:900}
-    .muted{color:var(--muted)}
+<link rel="icon" href="https://miro.medium.com/v2/resize:fit:979/1*DgKxy-ysmk92fE_T3KXqqQ.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 
-    /* Cards */
-    .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px}
-    .card{border:1px solid rgba(0,0,0,.06); border-radius:16px; padding:16px; background:#fff; box-shadow:0 8px 24px rgba(0,0,0,.06);
-      transform:translateY(14px); opacity:0}
-    .card.reveal{animation:reveal .7s ease-out forwards}
-    @keyframes reveal{to{transform:translateY(0); opacity:1}}
+<style>
+  :root{
+    --primary:#0f766e;   /* teal */
+    --accent:#f97316;    /* warm orange */
+    --ink:#111827;       /* deep */
+    --bg:#f5faf9;        /* soft */
+    --white:#ffffff;
+    --text:#111827;
+    --muted:#6b7280;
+    --border:#e5e7eb;
+  }
 
-    /* Gallery */
-    .gallery{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
-    .gallery img{border-radius:14px; aspect-ratio:4/3; object-fit:cover}
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:var(--bg);
+    color:var(--text);
+  }
+  a{color:var(--primary);text-decoration:none;}
+  a:hover{opacity:.9;}
 
-    /* Formula */
-    .formula{border-left:6px solid var(--accent); background:#fff9ce; padding:16px 18px; border-radius:12px}
-    .formula ol{margin:0; padding-left:18px}
-    .formula li{margin:8px 0}
+  /* HEADER */
+  header{
+    background:linear-gradient(135deg,#022c22,#0f766e,#111827);
+    color:#ecfdf5;
+    padding:24px 16px 18px;
+    border-bottom:4px solid var(--accent);
+  }
+  .wrap{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 14px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .brand img{
+    width:56px;
+    height:56px;
+    border-radius:14px;
+    border:2px solid var(--accent);
+    object-fit:cover;
+    background:#022c22;
+  }
+  .brand h1{
+    margin:0;
+    font-size:1.9rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+  }
+  .tagline{
+    margin:4px 0 0;
+    font-size:.94rem;
+    color:#bbf7d0;
+  }
 
-    /* Contact */
-    .contact-box{background:var(--primary); color:#fff; border-radius:18px; padding:20px; display:grid; gap:8px; border:1px solid rgba(0,0,0,.12)}
-    .contact-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:6px}
-    .contact-actions a{display:inline-block; background:var(--accent); color:#1a1500; padding:10px 14px; border-radius:12px; font-weight:800}
+  /* NAV */
+  nav{
+    background:#0f172a;
+    border-bottom:1px solid #0f2933;
+  }
+  .navwrap{
+    max-width:1120px;
+    margin:0 auto;
+    padding:8px 14px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+  }
+  nav a{
+    padding:7px 14px;
+    border-radius:999px;
+    font-weight:600;
+    font-size:.9rem;
+    color:#e5e7eb;
+    border:1px solid transparent;
+  }
+  nav a:hover{
+    border-color:var(--accent);
+    background:rgba(249,115,22,0.06);
+  }
 
-    footer{background:#0e3a1d; color:var(--accent); padding:18px; text-align:center; font-weight:700}
+  /* HERO */
+  .hero{
+    max-width:1120px;
+    margin:26px auto 20px;
+    padding:0 14px;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:22px;
+    align-items:center;
+  }
+  .hero img{
+    width:100%;
+    border-radius:18px;
+    border:4px solid var(--border);
+    object-fit:cover;
+    background:#ffffff;
+  }
+  .panel{
+    background:var(--white);
+    border-radius:16px;
+    padding:18px;
+    border:1px solid var(--border);
+  }
+  .panel h2{
+    margin:0 0 8px;
+    color:var(--ink);
+    font-size:1.6rem;
+  }
+  .panel p{
+    margin:0 0 10px;
+    font-size:.96rem;
+    color:var(--muted);
+  }
+  .tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-bottom:10px;
+  }
+  .pill{
+    padding:5px 11px;
+    border-radius:999px;
+    border:1px solid #99f6e4;
+    font-size:.78rem;
+    background:#ecfdf5;
+    color:#0f766e;
+  }
+  .cta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:4px;
+  }
+  .btn{
+    padding:9px 16px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:.9rem;
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    border:none;
+    cursor:pointer;
+    background:var(--primary);
+    color:#ecfdf5;
+  }
+  .btn.secondary{
+    background:var(--white);
+    color:var(--primary);
+    border:1px solid var(--primary);
+  }
 
-    @media (max-width:820px){
-      .hero-card{grid-template-columns:1fr; padding:20px}
-      .gallery{grid-template-columns:1fr}
-    }
-  </style>
+  /* SECTIONS */
+  .section{
+    max-width:1120px;
+    margin:18px auto;
+    padding:18px;
+    border-radius:16px;
+    background:var(--white);
+    box-shadow:0 4px 14px rgba(15,23,42,.04);
+  }
+  .section h2{
+    margin:0 0 8px;
+    font-size:1.32rem;
+    color:var(--ink);
+  }
+  .section p{
+    margin:4px 0 8px;
+    font-size:.94rem;
+    color:var(--muted);
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:12px;
+    margin-top:6px;
+  }
+  .card{
+    padding:10px;
+    border-radius:12px;
+    border:1px solid var(--border);
+    background:#f9fafb;
+  }
+  .card h3{
+    margin:0 0 4px;
+    font-size:1rem;
+    color:var(--primary);
+  }
+  .card p{
+    margin:0;
+    font-size:.84rem;
+    color:var(--muted);
+  }
+
+  /* GALLERY */
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:10px;
+    margin-top:6px;
+  }
+  .gallery img{
+    width:100%;
+    border-radius:12px;
+    border:2px solid var(--border);
+    object-fit:cover;
+    aspect-ratio:4/3;
+    background:#ffffff;
+  }
+
+  .contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:12px;
+    margin-top:4px;
+  }
+
+  footer{
+    margin-top:26px;
+    padding:16px 10px;
+    text-align:center;
+    font-size:.8rem;
+    background:#0f172a;
+    color:#9ca3af;
+    border-top:3px solid var(--accent);
+  }
+
+  @media(max-width:840px){
+    .hero{grid-template-columns:1fr;}
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ProfessionalService",
+  "name":"Ning Qingyuan LLC",
+  "email":"contact@trivanoa.shop",
+  "telephone":"+1-504-504-9155",
+  "url":"https://example.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"W SLAUSON AVE",
+    "addressLocality":"Los Angeles",
+    "addressRegion":"CA",
+    "postalCode":"90043",
+    "addressCountry":"US"
+  },
+  "image":[
+    "https://miro.medium.com/v2/resize:fit:979/1*DgKxy-ysmk92fE_T3KXqqQ.png",
+    "https://images.gastronom.ru/9S5gLZj6yvHpQSUfwSoe182e0civB2cQMoJIqvCe7yo/pr:article-cover-image/g:ce/rs:auto:0:0:0/L2Ntcy9hbGwtaW1hZ2VzLzljNjJlMTM2LTAzMWQtNDM0ZS1hMjY0LThlN2NkNzZlYzRmOS5qcGc.webp",
+    "https://www.reklamzamani.net/dosyalar/slider/1606385958160397041.jpg",
+    "https://www.pascoe.de/fileadmin/_processed_/3/f/csm_gewuerzzauber2-pascoe-12-2018_80ad9c6c20.jpg"
+  ],
+  "description":"Concept, branding and visual content services with a focus on food, flavor and lifestyle brands."
+}
+</script>
 </head>
 <body>
 
-  <!-- Header -->
-  <header>
-    <div class="topbar container">
-      <div class="brand">HUNANIMA</div>
-      <nav>
-        <a href="#about">À propos</a>
-        <a href="#products">Produits</a>
-        <a href="#gallery">Galerie</a>
-        <a href="#formula">Notre Formule</a>
-        <a href="#contact" class="cta-btn">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- HERO -->
-  <div class="hero-wrap">
-    <div class="container">
-      <div class="hero-card">
-        <div>
-          <span class="hero-badge">Machines Agricoles Simples</span>
-          <h1 class="hero-title">Travaillez malin. <span class="grad">Faites croître sûrement.</span></h1>
-          <p class="hero-sub">Équipements compacts, fiables et faciles à entretenir pour petites et moyennes exploitations — récolte, fourrage et manutention simplifiés.</p>
-          <div class="hero-actions">
-            <a class="btn" href="#products">Découvrir nos Produits</a>
-            <a class="btn secondary" href="#contact">Demander un Devis</a>
-          </div>
-          <p class="muted" style="margin-top:10px;">
-            Avenue Baratier, 95160 Montmorency • +33 7 38 50 26 36 • admin@tyusex.shop
-          </p>
-        </div>
-        <div class="hero-media">
-          <img src="https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg" alt="Champ & tracteur">
-          <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-          <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Outil de fourrage">
-          <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement de silo">
-        </div>
+<header>
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <img src="https://miro.medium.com/v2/resize:fit:979/1*DgKxy-ysmk92fE_T3KXqqQ.png" alt="Ning Qingyuan LLC logo">
+      <div>
+        <h1>Ning Qingyuan LLC</h1>
+        <p class="tagline">Flavor Concepts • Visual Campaigns • Brand Support — Los Angeles, CA</p>
       </div>
+    </a>
+  </div>
+</header>
+
+<nav>
+  <div class="navwrap">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#focus">Focus Areas</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <img src="https://images.gastronom.ru/9S5gLZj6yvHpQSUfwSoe182e0civB2cQMoJIqvCe7yo/pr:article-cover-image/g:ce/rs:auto:0:0:0/L2Ntcy9hbGwtaW1hZ2VzLzljNjJlMTM2LTAzMWQtNDM0ZS1hMjY0LThlN2NkNzZlYzRmOS5qcGc.webp" alt="Colorful dishes and spices">
+  <div class="panel">
+    <h2>Where flavor, visuals, and brand experience align.</h2>
+    <p>
+      Ning Qingyuan LLC partners with food, spice, and lifestyle brands to shape concepts, campaigns,
+      and content that look refined and feel authentic.
+    </p>
+    <div class="tags">
+      <span class="pill">🍽️ Food & Flavor Concepts</span>
+      <span class="pill">📸 Visual & Campaign Assets</span>
+      <span class="pill">🎯 Brand Positioning Support</span>
+      <span class="pill">🌐 Digital-Ready Content</span>
+    </div>
+    <div class="cta">
+      <a class="btn" href="tel:+15045049155">📞 Call: +1 504 504 9155</a>
+      <a class="btn secondary" href="mailto:contact@trivanoa.shop?subject=Ning%20Qingyuan%20Enquiry">✉️ Email: contact@trivanoa.shop</a>
     </div>
   </div>
+</section>
 
-  <!-- About -->
-  <section id="about" class="container">
-    <h2>À propos de nous</h2>
-    <p class="muted">
-      HUNANIMA conçoit des machines agricoles pratiques, avec des commandes simples et une maintenance facile.  
-      Notre objectif : des outils qui démarrent chaque matin et font gagner des heures aux champs.
-    </p>
-    <div class="cards" style="margin-top:12px">
-      <article class="card reveal" style="animation-delay:.00s"><strong>Fiabilité :</strong> Moins de capteurs, mécanique éprouvée, entretien simple.</article>
-      <article class="card reveal" style="animation-delay:.08s"><strong>Adaptabilité :</strong> Accessoires pour récolte, fourrage et manutention.</article>
-      <article class="card reveal" style="animation-delay:.16s"><strong>Support :</strong> Conseils pièces et entretien.</article>
-      <article class="card reveal" style="animation-delay:.24s"><strong>Valeur :</strong> Spécifications solides sans extras inutiles.</article>
+<section id="about" class="section">
+  <h2>About Ning Qingyuan LLC</h2>
+  <p>
+    Based in Los Angeles, <strong>Ning Qingyuan LLC</strong> focuses on concept-driven support for brands
+    that live in the world of taste, color, and experience — from artisan spices to modern dining concepts.
+  </p>
+  <p>
+    We help refine how your brand looks and communicates across key touchpoints without complicating your operations.
+  </p>
+</section>
+
+<section id="services" class="section">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Brand & Concept Support</h3>
+      <p>Shape narratives, visual direction, and key messaging aligned with your product and audience.</p>
     </div>
-  </section>
-
-  <!-- Products -->
-  <section id="products" class="container">
-    <h2>Produits</h2>
-    <div class="cards">
-      <article class="card reveal" style="animation-delay:.00s">
-        <h3>Mini Moissonneuse</h3>
-        <p>Récolte compacte pour petites parcelles ; transmission simple et faible consommation.</p>
-      </article>
-      <article class="card reveal" style="animation-delay:.08s">
-        <h3>Outils de Fourrage</h3>
-        <p>Accessoires de coupe et ramassage adaptés aux tracteurs de puissance moyenne.</p>
-      </article>
-      <article class="card reveal" style="animation-delay:.16s">
-        <h3>Silos & Manutention</h3>
-        <p>Chargeurs et vis de silo avec commandes simples.</p>
-      </article>
-      <article class="card reveal" style="animation-delay:.24s">
-        <h3>Kits de Service</h3>
-        <p>Filtres, courroies et fluides regroupés pour maximiser le temps de fonctionnement.</p>
-      </article>
+    <div class="card">
+      <h3>Visual & Promo Assets</h3>
+      <p>Design static and digital visuals suitable for websites, menus, banners, and campaigns.</p>
     </div>
-  </section>
-
-  <!-- Gallery -->
-  <section id="gallery" class="container">
-    <h2>Galerie</h2>
-    <div class="gallery">
-      <img src="https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg" alt="Tracteur au champ">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse gros plan">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Équipement de fourrage">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Chargeur de silo">
+    <div class="card">
+      <h3>Campaign Ideas</h3>
+      <p>Support in planning themed promotions around flavors, seasons, or product launches.</p>
     </div>
-  </section>
-
-  <!-- Notre Formule -->
-  <section id="formula" class="container">
-    <h2>Notre Formule (10 Points Clés)</h2>
-    <div class="formula">
-      <ol>
-        <li><strong>Design Simple :</strong> Commandes intuitives, pièces accessibles.</li>
-        <li><strong>Taille Adaptée :</strong> Puissance calibrée aux parcelles et tâches.</li>
-        <li><strong>Économie de Carburant :</strong> Moteurs et transmissions efficaces.</li>
-        <li><strong>Durabilité :</strong> Pièces d’usure renforcées ; pièces de rechange faciles.</li>
-        <li><strong>Sécurité :</strong> Protections, prise de force sécurisée, étiquettes claires.</li>
-        <li><strong>Maintenance :</strong> Kits de service et plannings inclus.</li>
-        <li><strong>Polyvalence :</strong> Un tracteur, plusieurs accessoires.</li>
-        <li><strong>Disponibilité :</strong> Devis rapides et délais réalistes.</li>
-        <li><strong>Formation :</strong> Initiation simple à la livraison.</li>
-        <li><strong>Suivi :</strong> Assistance téléphonique/email et conseils pièces.</li>
-      </ol>
+    <div class="card">
+      <h3>Content Guidance</h3>
+      <p>Suggestions for imagery, layout, and copy tone that keep your brand consistent.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Contact -->
-  <section id="contact" class="container">
-    <h2>Contact</h2>
-    <div class="contact-box">
-      <div><strong>Entreprise :</strong> HUNANIMA</div>
-      <div><strong>Domaine :</strong> Machines Agricoles Simples</div>
-      <div><strong>Adresse :</strong> Avenue Baratier, 95160 Montmorency, France</div>
-      <div><strong>Téléphone :</strong> +33 7 38 50 26 36</div>
-      <div><strong>Email :</strong> admin@tyusex.shop</div>
-      <div class="contact-actions">
-        <a href="mailto:admin@tyusex.shop?subject=Demande%20-%20HUNANIMA%20Machines%20Agricoles" target="_blank" rel="noopener">Envoyer un Email</a>
-        <a href="tel:+33738502636">Appeler</a>
-        <a href="https://wa.me/33738502636" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Avenue+Baratier+95160+Montmorency" target="_blank" rel="noopener">Ouvrir la Carte</a>
-      </div>
+<section id="focus" class="section">
+  <h2>Focus Areas</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Spices & Ingredients</h3>
+      <p>Visual and concept support for spice brands and ingredient lines.</p>
     </div>
-  </section>
+    <div class="card">
+      <h3>Food & Beverage Brands</h3>
+      <p>Support for cafés, bistros, specialty products, and packaged foods.</p>
+    </div>
+    <div class="card">
+      <h3>Promotional Creatives</h3>
+      <p>Banners and visuals suitable for online ads, social media, and displays.</p>
+    </div>
+    <div class="card">
+      <h3>Simple, Direct Collaboration</h3>
+      <p>Clear communication via email/phone with straightforward deliverables.</p>
+    </div>
+  </div>
+</section>
 
-  <footer>
-    © 2025 HUNANIMA — Tous droits réservés
-  </footer>
+<section id="gallery" class="section">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://www.reklamzamani.net/dosyalar/slider/1606385958160397041.jpg" alt="Promotional banner design">
+    <img src="https://www.pascoe.de/fileadmin/_processed_/3/f/csm_gewuerzzauber2-pascoe-12-2018_80ad9c6c20.jpg" alt="Spice and herb composition">
+    <img src="https://miro.medium.com/v2/resize:fit:979/1*DgKxy-ysmk92fE_T3KXqqQ.png" alt="Minimal brand graphic">
+  </div>
+</section>
 
-  <script>
-    // Apparition progressive des cartes
-    const observer = new IntersectionObserver(entries=>{
-      entries.forEach(e=>{
-        if(e.isIntersecting){ e.target.classList.add('reveal'); observer.unobserve(e.target); }
-      })
-    }, {threshold:.15});
-    document.querySelectorAll('.card').forEach(el=>observer.observe(el));
-  </script>
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <div>
+      <p>📧 <strong>Email:</strong> <a href="mailto:contact@trivanoa.shop">contact@trivanoa.shop</a></p>
+      <p>📞 <strong>Phone:</strong> <a href="tel:+15045049155">+1 504 504 9155</a></p>
+      <p>📍 <strong>Address:</strong> W Slauson Ave, Los Angeles, CA 90043, United States</p>
+    </div>
+    <div>
+      <p class="muted">
+        Share a short overview of your brand, what you need (visual support, concepts, campaigns),
+        and timing — we will respond with clear next steps.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Ning Qingyuan LLC — Flavor Concepts & Brand Solutions, Los Angeles, CA.</p>
+</footer>
+
 </body>
 </html>
